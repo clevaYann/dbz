@@ -1,0 +1,23 @@
+
+<div class="navbar">
+    <button (click)="previousCharacters()">Previous</button>
+    <p>Page {{ currentPage() }}</p>
+    <button (click)="nextCharacters()">Next</button>
+</div>
+
+<div class="list-character">
+
+    @for (character of characters$ | async; track character.id) {
+        <div class="character-card">
+            <img [src]="character.imageUrl" alt="{{ character.name }}" class="character-image">
+            <h2>{{ character.name }}</h2>
+            <p><span class="info-label">Ki:</span> {{ character.ki }}</p>
+            <p><span class="info-label">Max Ki:</span> {{ character.maxKi }}</p>
+            <p><span class="info-label">Race:</span> {{ character.race }}</p>
+            <p><span class="info-label">Gender:</span> {{ character.gender }}</p>
+            <p><span class="info-label">Description:</span> {{ character.description }}</p>
+            <p><span class="info-label">Affiliation:</span> {{ character.affiliation }}</p>
+        </div>
+    }
+    
+</div>

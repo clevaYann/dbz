@@ -1,0 +1,9 @@
+<div class="liste-caracteres">
+@for (character of characters; track character.id) {
+  <div class="charactere">
+    <h2>{{ character.name }}</h2>
+    <img ngSrc="{{ character.image }}" height="300" width="200" alt="{{ character.name }}" />
+
+  </div>
+}
+</div>

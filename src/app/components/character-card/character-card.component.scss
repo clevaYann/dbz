@@ -1,0 +1,61 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  background: #1a1a2e;
+  border: 1px solid #f5a623;
+  border-radius: 12px;
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.2s, box-shadow 0.2s;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(245, 166, 35, 0.3);
+  }
+
+  &__image-wrapper {
+    background: #0f0f23;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+
+    img {
+      max-height: 100%;
+      max-width: 100%;
+      object-fit: contain;
+    }
+  }
+
+  &__body {
+    padding: 12px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  &__name {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #f5a623;
+    margin: 0;
+  }
+
+  &__race {
+    font-size: 0.8rem;
+    color: #aaa;
+  }
+
+  &__stats {
+    font-size: 0.85rem;
+    color: #e0e0e0;
+  }
+
+  &__affiliation {
+    font-size: 0.75rem;
+    color: #f5a623;
+    opacity: 0.8;
+    margin-top: 4px;
+  }
+}

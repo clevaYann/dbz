@@ -1,0 +1,13 @@
+<a class="card" [routerLink]="['/characters', character().id]">
+  <div class="card__image-wrapper">
+    <img [src]="character().image" [alt]="character().name" loading="lazy" />
+  </div>
+  <div class="card__body">
+    <h2 class="card__name">{{ character().name }}</h2>
+    <span class="card__race">{{ character().race }}</span>
+    <div class="card__stats">
+      <span class="card__ki">Ki : {{ character().ki }}</span>
+    </div>
+    <span class="card__affiliation">{{ character().affiliation }}</span>
+  </div>
+</a>

@@ -1,0 +1,46 @@
+.loader {
+  text-align: center;
+  padding: 60px;
+  font-size: 1.2rem;
+  color: #f5a623;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 24px;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  padding: 24px;
+
+  span {
+    color: #e0e0e0;
+    font-size: 0.95rem;
+  }
+
+  button {
+    background: #f5a623;
+    color: #0f0f23;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 18px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: opacity 0.2s;
+
+    &:disabled {
+      opacity: 0.3;
+      cursor: not-allowed;
+    }
+
+    &:not(:disabled):hover {
+      opacity: 0.85;
+    }
+  }
+}

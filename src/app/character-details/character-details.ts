@@ -3,7 +3,6 @@ import { HttpClient } from '@angular/common/http';
 import { Component, effect, inject, input } from '@angular/core';
 import { map, Observable, of } from 'rxjs';
 import { Character } from '../models/character';
-import { CharacterDetailsResponse } from '../models/character-details-response';
 
 interface DragonBallCharacterDetails {
   id: number;
@@ -40,6 +39,7 @@ export class CharacterDetails {
       .pipe(
         map((response) => ({
           ...character,
+          name: response.name,
           description: response.description,
           image: response.image,
           ki: response.ki,

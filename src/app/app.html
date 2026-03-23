@@ -1,1 +1,20 @@
 <h1>Dragon Ball Z</h1>
+<div class="personnages">
+@for(personnage of personnages$ | async ; track personnage.id)
+{
+  <div class="personage">
+    <div class="gauche">
+      <img [src]="personnage.image">
+      <h1>{{ personnage.name }}</h1>
+    </div>
+    <div class="droite">
+      <label>Ki : {{ personnage.ki }}</label>
+      <label>Ki max : {{ personnage.maxKi }}</label>
+      <label>Race : {{ personnage.race }}</label>
+      <label>Gender : {{ personnage.gender }}</label>
+      <label>Description : {{ personnage.description }}</label>
+      <label>Affiliation : {{ personnage.affiliation }}</label>
+    </div>
+  </div>
+}
+</div>

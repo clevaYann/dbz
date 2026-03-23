@@ -1,1 +1,28 @@
-<h1>Dragon Ball Z</h1>
+<main class="app-container">
+  <header class="hero">
+    <h1 class="dbz-title">
+      <span class="small">Universe</span>
+      Dragon Ball Z
+    </h1>
+    <div class="z-line"></div>
+  </header>
+
+  <section class="content">
+    <app-characters [characters]="characters()"/>
+  </section>
+
+  <footer class="actions">
+    <button 
+      class="btn-dbz" 
+      (click)="loadMore()" 
+      [disabled]="isLoading()">
+      
+      @if (isLoading()) {
+        <span class="loader"></span>
+      } @else {
+        <span class="btn-text">Charger plus de Guerriers</span>
+        <span class="btn-icon">⚡</span>
+      }
+    </button>
+  </footer>
+</main>

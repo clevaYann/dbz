@@ -1,0 +1,38 @@
+<div class="characters-grid">
+  @for (char of characters()?.items; track char.id) {
+    <div class="card">
+      <div class="card-image">
+        <img [src]="char.image" [alt]="char.name">
+      </div>
+      
+      <div class="card-content">
+        <div class="card-header">
+          <h2 class="name">{{ char.name }}</h2>
+          <span class="affiliation">{{ char.affiliation }}</span>
+        </div>
+
+        <div class="stats">
+          <div class="stat-item">
+            <span class="label">Ki:</span>
+            <span class="value">{{ char.ki }}</span>
+          </div>
+          <div class="stat-item">
+            <span class="label">Max Ki:</span>
+            <span class="value">{{ char.maxKi }}</span>
+          </div>
+        </div>
+
+        <p class="description">
+          {{ char.description.length > 100 ? (char.description | slice:0:100) + '...' : char.description }}
+        </p>
+
+        <div class="footer-tags">
+          <span class="tag">{{ char.race }}</span>
+          <span class="tag">{{ char.gender }}</span>
+        </div>
+      </div>
+    </div>
+  } @empty {
+    <p>Aucun guerrier Z à l'horizon...</p>
+  }
+</div>

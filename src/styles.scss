@@ -1,1 +1,13 @@
 /* You can add global styles to this file, and also import other style files */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%; // Force la structure à prendre toute la hauteur
+  background-color: #1a1a1b; // La couleur de fond DBZ
+}
+
+app-root {
+  display: block;
+  min-height: 100vh; // 100% de la hauteur de la vue (Viewport Height)
+  background-color: #1a1a1b;
+}

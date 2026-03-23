@@ -1,0 +1,19 @@
+<section class="character-list">
+  <h2>Univers Dragon Ball</h2>
+
+  <div class="cards">
+    @for (char of characters(); track char.id) {
+    <article class="card">
+      <img [src]="char.image" [alt]="char.name">
+
+      <div class="card-content">
+        <h3>{{ char.name }}</h3>
+        <p>{{ char.race }} · {{ char.gender }}</p>
+        <p><strong>Affiliation :</strong> {{ char.affiliation }}</p>
+      </div>
+    </article>
+    } @empty {
+    <p class="loading">Chargement des personnages...</p>
+    }
+  </div>
+</section>

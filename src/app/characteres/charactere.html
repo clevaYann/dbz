@@ -1,0 +1,5 @@
+<div class="liste-caracteres">
+@for (character of (characters$|async); track character.id) {
+  <app-detail [charactere]="character"></app-detail>
+}
+</div>

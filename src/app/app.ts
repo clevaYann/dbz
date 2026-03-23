@@ -1,5 +1,5 @@
 import { Component, signal } from '@angular/core';
-import { Character } from './charactere/charactere';
+import { Character } from './characteres/charactere';
 
 
 @Component({

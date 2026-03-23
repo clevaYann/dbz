@@ -1,0 +1,18 @@
+<div class="item-wrapper">
+<div class="charactere" (click)="showDetails()">
+    <h2>{{ charactere().name }}</h2>
+    <img src ="{{ charactere().image }}" alt="{{ charactere().name }}" />
+</div>
+
+@if (detailDisplayed) {
+  <div class="detail">
+    <ul>
+      <li> <strong>KI</strong> : {{charactere().ki}}</li>
+      <li> <strong>Max KI</strong> : {{charactere().maxKi}}</li>
+      <li> <strong>Race</strong> : {{charactere().race}}</li>
+      <li> <strong>Gender</strong> : {{charactere().gender}}</li>
+      <li> <strong>Description</strong> : {{charactere().description}}</li>
+    </ul>
+  </div>
+}
+</div>

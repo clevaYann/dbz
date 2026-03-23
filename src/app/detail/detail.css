@@ -1,0 +1,33 @@
+
+.item-wrapper {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+
+.charactere {
+  flex-shrink: 0;
+  width: 250px;
+  border: 1px solid #ddd;
+  padding: 10px;
+  border-radius: 12px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.charactere img {
+  width: 100%;
+  height: 400;
+  border-radius: 8px;
+}
+
+
+.detail {
+  flex: 1;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  border-left: 4px solid #e44d26;
+}

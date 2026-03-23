@@ -1,0 +1,5 @@
+<div class="grille-personnages">
+  @for (personnage of personnages(); track personnage.id) {
+    <app-carte-personnage [personnage]="personnage" />
+  }
+</div>

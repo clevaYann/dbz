@@ -1,0 +1,15 @@
+<div class="carte">
+  <div class="carte-image">
+    <img [src]="personnage().image" [alt]="personnage().name" />
+  </div>
+  <div class="carte-info">
+    <h2>{{ personnage().name }}</h2>
+    <p class="race-genre">{{ personnage().race }} - {{ personnage().gender }}</p>
+    <p class="label">Base Ki:</p>
+    <p class="valeur">{{ personnage().ki }}</p>
+    <p class="label">Total Ki:</p>
+    <p class="valeur">{{ personnage().maxKi }}</p>
+    <p class="label">Afilliation:</p>
+    <p class="valeur">{{ personnage().affiliation }}</p>
+  </div>
+</div>

@@ -1,0 +1,23 @@
+@if (details) {
+  <app-characters-details
+    [char]="details" 
+    (closeDetails)="details = null">
+  </app-characters-details>
+} @else {
+<h1>liste perso dragon ball</h1>
+<ul>
+  @for (char of characters; track char.id) {   
+    <li (click)="onCharacter(char)">
+    <img [src]="char.image" [alt]="char.name" style="height: 200px;">
+    <h2>{{ char.name }}</h2>
+    {{ char.race }} - {{ char.gender }}<br>
+    Base KI:{{ char.ki }}<br>
+    Total KI:{{ char.maxKi }}<br>        
+    Affiliation:{{ char.affiliation }}
+    </li> 
+
+
+  }
+</ul>
+}
+

@@ -1,0 +1,7 @@
+<button (click)="closeDetail()">Retour à la liste</button>
+
+<img [src]="char().image" [alt]="char().name" width="200">
+<h1>{{ char().name }}</h1>
+Race: {{ char().race }}
+Description: {{ char().description }}
+KI: {{ char().ki }} / {{ char().maxKi }}

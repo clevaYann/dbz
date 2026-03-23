@@ -1,0 +1,12 @@
+<ul>
+  @for (perso of persos(); track perso.id) {
+    <li>
+      <img src="{{ perso.image }}"/>
+      <h2>{{ perso.name }} </h2>
+      <p>{{ perso.race }} - {{ perso.gender }}</p>
+      <p>Base ki : {{ perso.ki }}</p>
+      <p>Total ki : {{ perso.maxKi }}</p>
+      <p>Affiliation : {{ perso.affiliation }}</p>
+    </li>
+  }
+</ul>

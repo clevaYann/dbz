@@ -1,1 +1,4 @@
 <h1>Dragon Ball Z</h1>
+<app-persos [persos]="(persos$ | async) ?? []" />
+<button (click)="previous()">Previous</button>
+<button (click)="next()">Next</button>

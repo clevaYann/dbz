@@ -1,0 +1,16 @@
+<section class="character-list-container">
+  <ul>
+    @for (character of characters(); track character.id) {
+      <li [class.active]="character.id === selectedCharacter()?.id" (click)="showDetails(character)">
+        <p>{{ character.name }}</p>
+        <p>{{ character.viewCount ?? 0 }} vues</p>
+      </li>
+    }
+  </ul>
+</section>
+<section class="selected-character-container">
+  @if (selectedCharacter(); as selectedCharacter) {
+    <app-character-details [character]="selectedCharacter"></app-character-details>
+  }
+</section>
+

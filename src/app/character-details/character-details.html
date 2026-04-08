@@ -1,0 +1,14 @@
+@if (character$ | async; as character) {
+  <h1>{{ character.name }}</h1>
+  <p>{{ character.description }}</p>
+  @if (character.image) {
+    <img [src]="character.image" with="200" height="200" />
+  }
+  <p>Race: {{ character.race }}</p>
+  <p>Genre: {{ character.gender }}</p>
+  <p>Affiliation: {{ character.affiliation }}</p>
+  <p>Ki: {{ character.ki }}</p>
+  <p>Max Ki: {{ character.maxKi }}</p>
+} @else {
+  <p>Les details de ce personnage n'ont pas pu etre recuperes.</p>
+}
